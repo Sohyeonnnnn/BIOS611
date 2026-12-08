@@ -1,0 +1,26 @@
+Model 2: Multicollinearity assessment
+                       GVIF Df GVIF^(1/(2*Df))
+gambling_specific  4.728972  1        2.174620
+app_store_category 4.728972  3        1.295571
+
+Model 3: Multicollinearity assessment
+                      GVIF Df GVIF^(1/(2*Df))
+gambling_specific 2.002436  1        1.415075
+primary_genre     2.002436  6        1.059571
+
+Model 4: Complete aliasing
+Model :
+average_user_rating ~ gambling_specific + primary_genre + app_store_category
+
+Complete :
+                        (Intercept) gambling_specificY primary_genreFinance
+app_store_categoryother  1           0                  0                  
+                        primary_genreGames primary_genreLifestyle
+app_store_categoryother -1                  0                    
+                        primary_genreMedical primary_genreProductivity
+app_store_categoryother  0                    0                       
+                        primary_genreUtilities app_store_categoryharm-reduction
+app_store_categoryother  0                     -1                              
+                        app_store_categorynot-gambling
+app_store_categoryother -1                            
+
